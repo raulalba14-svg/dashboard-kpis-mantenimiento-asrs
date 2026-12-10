@@ -1,0 +1,24 @@
+# GitHub desactiva los workflows programados si el repo pasa 60 días sin actividad.
+# Este workflow hace un commit vacío una vez al mes para que eso no ocurra
+# y "Keep Streamlit awake" siga funcionando.
+name: Keep repo active
+
+on:
+  schedule:
+    - cron: '17 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  keep-active:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Commit vacío para mantener el repo activo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "chore: mantener repo activo [skip ci]"
+          git push
