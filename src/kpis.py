@@ -2,7 +2,7 @@
 Capa de cálculo de KPIs — funciones puras de pandas.
 
 No importa streamlit. Reciben DataFrames, devuelven Series/DataFrames/escalares.
-Las fórmulas corresponden a la sección 3 de Documentacionfuncional.md.
+Cada función documenta la fórmula del KPI que calcula.
 """
 
 from __future__ import annotations
