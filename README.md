@@ -1,5 +1,7 @@
 # Del log del WMS a la decisión de mantenimiento
 
+> **In short:** maintenance KPI dashboard for automated warehouses (AS/RS). It turns raw WMS/WCS logs into MTTR, MTBF, availability and failure patterns by machine, zone and rack position. Python, pandas and Streamlit. All data is synthetic. [Live demo](https://dashboard-kpis-mantenimiento-asrs-ep8nttdf9imwcwvdnhhzpx.streamlit.app)
+
 > Dashboard de KPIs de mantenimiento para almacenes automáticos (AS/RS).
 > Convierte los registros crudos de un WMS/WCS en MTTR, MTBF, disponibilidad
 > y patrones de fallo accionables a nivel de equipo, zona y celda.
